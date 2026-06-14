@@ -511,6 +511,30 @@
     }
     .portfolio-item:hover .portfolio-img { transform: scale(1.07); }
 
+    /* browser-chrome mockup frame */
+    .browser-chrome {
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 28px;
+      background: rgba(12,14,30,0.95);
+      backdrop-filter: blur(4px);
+      display: flex; align-items: center;
+      padding: 0 10px; gap: 5px;
+      z-index: 3;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      flex-shrink: 0;
+    }
+    .b-dot {
+      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+    }
+    .b-dot-r { background: #ff5f57; }
+    .b-dot-y { background: #febc2e; }
+    .b-dot-g { background: #28c840; }
+    .b-bar {
+      flex: 1; height: 13px;
+      background: rgba(255,255,255,0.07);
+      border-radius: 20px; margin-left: 6px;
+    }
+
     /* bottom gradient so text is legible on image */
     .portfolio-gradient {
       position: absolute; bottom: 0; left: 0; right: 0; height: 55%;
@@ -1270,8 +1294,8 @@
       <div class="portfolio-visual">
         <div class="portfolio-bg">
           <img
-            src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=1200&q=82&fit=crop&crop=center"
-            alt="Veles Luxury Estates"
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=82&fit=crop&crop=center"
+            alt="Veles Luxury Estates website"
             class="portfolio-img"
           />
           <div class="portfolio-gradient"></div>
@@ -1296,8 +1320,8 @@
       <div class="portfolio-visual">
         <div class="portfolio-bg">
           <img
-            src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=82&fit=crop&crop=center"
-            alt="Nexus AI Platform"
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=900&q=82&fit=crop&crop=center"
+            alt="Nexus AI Platform website"
             class="portfolio-img"
           />
           <div class="portfolio-gradient"></div>
@@ -1321,9 +1345,15 @@
     <div class="portfolio-item">
       <div class="portfolio-visual">
         <div class="portfolio-bg">
+          <div class="browser-chrome">
+            <div class="b-dot b-dot-r"></div>
+            <div class="b-dot b-dot-y"></div>
+            <div class="b-dot b-dot-g"></div>
+            <div class="b-bar"></div>
+          </div>
           <img
             src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=900&q=82&fit=crop&crop=center"
-            alt="Aurelia Jewellery"
+            alt="Aurelia Jewellery website"
             class="portfolio-img"
           />
           <div class="portfolio-gradient"></div>
@@ -1352,9 +1382,15 @@
     <div class="portfolio-item">
       <div class="portfolio-visual">
         <div class="portfolio-bg">
+          <div class="browser-chrome">
+            <div class="b-dot b-dot-r"></div>
+            <div class="b-dot b-dot-y"></div>
+            <div class="b-dot b-dot-g"></div>
+            <div class="b-bar"></div>
+          </div>
           <img
             src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=82&fit=crop&crop=center"
-            alt="Kosmos Restaurant"
+            alt="Kosmos Restaurant website"
             class="portfolio-img"
           />
           <div class="portfolio-gradient"></div>
@@ -1379,8 +1415,8 @@
       <div class="portfolio-visual">
         <div class="portfolio-bg">
           <img
-            src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&q=82&fit=crop&crop=center"
-            alt="Athena Wellness"
+            src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=900&q=82&fit=crop&crop=center"
+            alt="Athena Wellness website"
             class="portfolio-img"
           />
           <div class="portfolio-gradient"></div>
@@ -1405,8 +1441,8 @@
       <div class="portfolio-visual">
         <div class="portfolio-bg">
           <img
-            src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=900&q=82&fit=crop&crop=center"
-            alt="Apollo Architecture"
+            src="https://images.unsplash.com/photo-1618788372246-79faff0c3742?w=900&q=82&fit=crop&crop=center"
+            alt="Apollo Architecture website"
             class="portfolio-img"
           />
           <div class="portfolio-gradient"></div>
