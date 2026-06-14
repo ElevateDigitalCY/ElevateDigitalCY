@@ -1,0 +1,4 @@
+node_modules/
+temporary screenshots/
+server.log
+temp-shot.mjs
